@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Natalia
+# 👋 Hi, I'm Tany
 
 ## AI • Blockchain • Web3 Developer
 
